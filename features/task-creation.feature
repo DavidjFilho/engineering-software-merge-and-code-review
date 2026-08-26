@@ -9,7 +9,8 @@ Feature: Criação de tarefa
     And confirmar a criação
     Then a nova tarefa deve aparecer na lista de tarefas
 
-    Scenario: Tentar criar uma tarefa sem título
+  Scenario: Tentar criar uma tarefa com título vazio
     Given que o usuário está na página de criação de tarefas
-    When tentar criar uma tarefa sem informar um título
-    Then o sistema deve informar que o título é obrigatório
+    When informar apenas espaços no título da tarefa
+    And confirmar a criação
+    Then o sistema deve informar que o título da tarefa é inválido
