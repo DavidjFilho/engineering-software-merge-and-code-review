@@ -7,7 +7,7 @@ Feature: Criação de tarefa
     Given que o usuário está na página de criação de tarefas
     When informar o título da tarefa
     And confirmar a criação
-    Then a nova tarefa deve ser adicionada à lista de tarefas
+    Then a nova tarefa deve aparecer na lista de tarefas
 
     Scenario: Tentar criar uma tarefa sem título
     Given que o usuário está na página de criação de tarefas
