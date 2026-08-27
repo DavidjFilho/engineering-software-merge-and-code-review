@@ -19,3 +19,10 @@ Feature: Criação de tarefa
     Given que já existe uma tarefa com o título informado
     When o usuário tentar criar uma nova tarefa com o mesmo título
     Then o sistema deve informar que a tarefa já existe
+
+  Scenario: Criar uma tarefa com prioridade
+    Given que o usuário está na página de criação de tarefas
+    When informar o título da tarefa
+    And selecionar uma prioridade para a tarefa
+    And confirmar a criação
+    Then a nova tarefa deve ser adicionada à lista com a prioridade selecionada
