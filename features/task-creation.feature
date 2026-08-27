@@ -14,3 +14,8 @@ Feature: Criação de tarefa
     When informar apenas espaços no título da tarefa
     And confirmar a criação
     Then o sistema deve informar que o título da tarefa é inválido
+
+  Scenario: Tentar criar uma tarefa duplicada
+    Given que já existe uma tarefa com o título informado
+    When o usuário tentar criar uma nova tarefa com o mesmo título
+    Then o sistema deve informar que a tarefa já existe
