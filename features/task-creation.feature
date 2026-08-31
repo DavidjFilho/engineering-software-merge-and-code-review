@@ -34,6 +34,6 @@ Feature: Criação de tarefa
     When informar o título da tarefa
     And selecionar uma data de vencimento
     And confirmar a criação
-    Then a nova tarefa deve ser adicionada à lista
+    Then a nova tarefa deve aparecer corretamente na lista de tarefas
     And a data de vencimento deve ser exibida na tarefa
 >>>>>>> dev
