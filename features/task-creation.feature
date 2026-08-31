@@ -19,6 +19,7 @@ Feature: Criação de tarefa
     Given que já existe uma tarefa com o título informado
     When o usuário tentar criar uma nova tarefa com o mesmo título
     Then o sistema deve informar que a tarefa já existe
+<<<<<<< HEAD
 
   Scenario: Criar uma tarefa com prioridade
     Given que o usuário está na página de criação de tarefas
@@ -26,3 +27,13 @@ Feature: Criação de tarefa
     And selecionar uma prioridade para a tarefa
     And confirmar a criação
     Then a nova tarefa deve ser adicionada à lista com a prioridade selecionada
+=======
+    
+  Scenario: Criar uma tarefa com data de vencimento
+    Given que o usuário está na página de criação de tarefas
+    When informar o título da tarefa
+    And selecionar uma data de vencimento
+    And confirmar a criação
+    Then a nova tarefa deve ser adicionada à lista
+    And a data de vencimento deve ser exibida na tarefa
+>>>>>>> dev
