@@ -51,3 +51,10 @@ Feature: Criação de tarefa
     And confirmar a criação
     Then a tarefa deve ser criada com a categoria selecionada
 
+  Scenario: Criar uma tarefa com lembrete
+    Given que o usuário está na página de criação de tarefas
+    When informar o título da tarefa
+    And definir uma data e horário para o lembrete
+    And confirmar a criação
+    Then a tarefa deve ser criada com sucesso
+    And o lembrete deve ser exibido na tarefa
