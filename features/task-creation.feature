@@ -43,3 +43,11 @@ Feature: Criação de tarefa
     And confirmar a criação
     Then a tarefa deve ser criada com a descrição informada
 
+
+  Scenario: Criar uma tarefa com categoria
+    Given que o usuário está na página de criação de tarefas
+    When informar o título da tarefa
+    And selecionar uma categoria
+    And confirmar a criação
+    Then a tarefa deve ser criada com a categoria selecionada
+
